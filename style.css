@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  overflow: hidden;
+}
+
+.clock-container {
+  text-align: center;
+  padding: 20px 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 30px rgba(0, 255, 200, 0.8);
+}
+
+.clock {
+  font-size: 4rem;
+  letter-spacing: 4px;
+  text-shadow: 0 0 20px #00ffe7, 0 0 40px #00ffe7;
+}
+
+.date {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  opacity: 0.9;
+}
+
+.tagline {
+  margin-top: 15px;
+  font-size: 1rem;
+  font-style: italic;
+  color: #00ffe7;
+}
+
+/* toggle creation */
+
+.switch{
+  position: relative;
+  display: inline-block;
+  margin: 10px;
+  height: 34px;
+  width: 60px;
+}
+
+/* Hide the default HTML checkbod */
+.switch input{
+  height: 0;
+  width: 0;
+  opacity: 0;
+}
+
+/* The slider */
+.slider{
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 34px;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider::before{
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  border-radius: 50%;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider{
+  background-color: #2196F3;
+}
+
+input:focus + .slider{
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+
