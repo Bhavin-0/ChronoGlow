@@ -48,7 +48,22 @@ function setDate(){
     document.getElementById('date').textContent = formattedDate;
 }
 
+function setGreeting(){
+    let hour = new Date().getHours();
+    const greet = document.getElementById('greetings');
+
+    if(hour < 12){
+        greet.textContent = "☀️ Good Morning!";
+
+    }else if(hour < 18){
+        greet.textContent = "🌞 Good Afternoon!";
+    }else{
+        greet.textContent = "🌙 Good Evening!";
+    }
+}
+
 setDate();
+setGreeting();
 
 updateTime();
 setInterval(updateTime,1000);

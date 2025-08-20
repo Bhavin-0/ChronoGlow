@@ -10,6 +10,13 @@ body {
   overflow: hidden;
 }
 
+/* greetings */
+.greetings{
+  padding: 15px;
+  font-weight: bolder;
+  font-size: larger;
+}
+
 .clock-container {
   text-align: center;
   padding: 20px 40px;
